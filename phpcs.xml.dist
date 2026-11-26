@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ruleset name="Business Bloomer Embed LinkedIn Posts">
+	<description>WordPress Coding Standards for Business Bloomer Embed LinkedIn Posts.</description>
+
+	<arg name="extensions" value="php"/>
+	<arg value="sp"/>
+
+	<rule ref="WordPress-Extra"/>
+
+	<!-- block.json loads the editor script's dependencies from this exact file name. -->
+	<rule ref="WordPress.Files.FileName.NotHyphenatedLowercase">
+		<exclude-pattern>block/index.asset.php</exclude-pattern>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="bbefl"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="business-bloomer-embed-linkedin-posts"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>
