@@ -1,4 +1,4 @@
-=== Business Bloomer Embed LinkedIn Posts ===
+=== Business Bloomer Post Embeds for LinkedIn ===
 Contributors: businessbloomer
 Tags: linkedin, embed, block, social, lnkd.in
 Requires at least: 6.5
@@ -26,7 +26,7 @@ WordPress embeds YouTube videos, X posts and Spotify tracks when you paste their
 
 = Which links work? =
 
-* Short links: `https://lnkd.in/...`
+* Short links: `lnkd.in/...` links from LinkedIn's Share button
 * Post links: `https://www.linkedin.com/posts/name_title-share-1234567890-abcd/`
 * Feed links: `https://www.linkedin.com/feed/update/urn:li:activity:1234567890/`
 

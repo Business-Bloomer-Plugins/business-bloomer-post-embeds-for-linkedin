@@ -12,7 +12,7 @@
 		"social",
 		"post"
 	],
-	"textdomain": "business-bloomer-embed-linkedin-posts",
+	"textdomain": "business-bloomer-post-embeds-for-linkedin",
 	"attributes": {
 		"url": {
 			"type": "string",

@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<ruleset name="Business Bloomer Embed LinkedIn Posts">
-	<description>WordPress Coding Standards for Business Bloomer Embed LinkedIn Posts.</description>
+<ruleset name="Business Bloomer Post Embeds for LinkedIn">
+	<description>WordPress Coding Standards for Business Bloomer Post Embeds for LinkedIn.</description>
 
 	<arg name="extensions" value="php"/>
 	<arg value="sp"/>
@@ -23,7 +23,7 @@
 	<rule ref="WordPress.WP.I18n">
 		<properties>
 			<property name="text_domain" type="array">
-				<element value="business-bloomer-embed-linkedin-posts"/>
+				<element value="business-bloomer-post-embeds-for-linkedin"/>
 			</property>
 		</properties>
 	</rule>

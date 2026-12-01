@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Business Bloomer Embed LinkedIn Posts
+ * Plugin Name:       Business Bloomer Post Embeds for LinkedIn
  * Description:       Embed LinkedIn posts with a block, or paste a LinkedIn post URL or lnkd.in short link on its own line.
  * Version:           1.0.0
  * Requires at least: 6.5
@@ -9,9 +9,9 @@
  * Author URI:        https://www.businessbloomer.com
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       business-bloomer-embed-linkedin-posts
+ * Text Domain:       business-bloomer-post-embeds-for-linkedin
  *
- * @package Business_Bloomer_Embed_LinkedIn_Posts
+ * @package Business_Bloomer_Post_Embeds_For_LinkedIn
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -125,6 +125,6 @@ function bbefl_iframe( $urn, $height = 600, $compact = false ) {
 		'<iframe src="%s" width="504" height="%d" style="max-width:100%%;border:0" loading="lazy" allowfullscreen title="%s"></iframe>',
 		esc_url( $src ),
 		absint( $height ),
-		esc_attr__( 'Embedded LinkedIn post', 'business-bloomer-embed-linkedin-posts' )
+		esc_attr__( 'Embedded LinkedIn post', 'business-bloomer-post-embeds-for-linkedin' )
 	);
 }

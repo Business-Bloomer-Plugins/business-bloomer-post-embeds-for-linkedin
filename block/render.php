@@ -2,7 +2,7 @@
 /**
  * Front-end and editor-preview render for the LinkedIn Post block.
  *
- * @package Business_Bloomer_Embed_LinkedIn_Posts
+ * @package Business_Bloomer_Post_Embeds_For_LinkedIn
  * @var array $attributes Block attributes.
  */
 

@@ -1,7 +1,6 @@
 ( function ( blocks, element, blockEditor, components, ServerSideRender, i18n ) {
 	const el = element.createElement;
 	const __ = i18n.__;
-	const TD = 'business-bloomer-embed-linkedin-posts';
 	const { useBlockProps, InspectorControls, BlockControls, RichText } = blockEditor;
 	const { Placeholder, TextControl, Button, PanelBody, RangeControl, ToggleControl, ToolbarGroup, ToolbarButton } = components;
 
@@ -25,8 +24,8 @@
 					Placeholder,
 					{
 						icon: 'linkedin',
-						label: __( 'LinkedIn URL', TD ),
-						instructions: __( 'Paste a LinkedIn post URL or lnkd.in short link.', TD ),
+						label: __( 'LinkedIn URL', 'business-bloomer-post-embeds-for-linkedin' ),
+						instructions: __( 'Paste a LinkedIn post URL or lnkd.in short link.', 'business-bloomer-post-embeds-for-linkedin' ),
 					},
 					el(
 						'form',
@@ -47,10 +46,10 @@
 							value: draft,
 							placeholder: 'https://lnkd.in/…',
 							onChange: setDraft,
-							label: __( 'LinkedIn URL', TD ),
+							label: __( 'LinkedIn URL', 'business-bloomer-post-embeds-for-linkedin' ),
 							hideLabelFromVision: true,
 						} ) ),
-						el( Button, { variant: 'primary', type: 'submit', disabled: ! valid, __next40pxDefaultSize: true }, __( 'Embed', TD ) )
+						el( Button, { variant: 'primary', type: 'submit', disabled: ! valid, __next40pxDefaultSize: true }, __( 'Embed', 'business-bloomer-post-embeds-for-linkedin' ) )
 					)
 				)
 			);
@@ -61,13 +60,13 @@
 			null,
 			el( BlockControls, null, el( ToolbarGroup, null, el( ToolbarButton, {
 				icon: 'edit',
-				label: __( 'Edit URL', TD ),
+				label: __( 'Edit URL', 'business-bloomer-post-embeds-for-linkedin' ),
 				onClick: () => setEditing( true ),
 			} ) ) ),
-			el( InspectorControls, null, el( PanelBody, { title: __( 'Settings', TD ) }, el( ToggleControl, {
+			el( InspectorControls, null, el( PanelBody, { title: __( 'Settings', 'business-bloomer-post-embeds-for-linkedin' ) }, el( ToggleControl, {
 				__nextHasNoMarginBottom: true,
-				label: __( 'Compact post', TD ),
-				help: __( 'Show the first lines with a "…more" link, like LinkedIn\'s collapsed embed.', TD ),
+				label: __( 'Compact post', 'business-bloomer-post-embeds-for-linkedin' ),
+				help: __( 'Show the first lines with a "…more" link, like LinkedIn\'s collapsed embed.', 'business-bloomer-post-embeds-for-linkedin' ),
 				checked: attributes.compact,
 				onChange: ( compact ) => {
 					const update = { compact };
@@ -80,8 +79,8 @@
 			} ), el( RangeControl, {
 				__nextHasNoMarginBottom: true,
 				__next40pxDefaultSize: true,
-				label: __( 'Height (px)', TD ),
-				help: __( 'LinkedIn does not report a height, so set one that fits the post.', TD ),
+				label: __( 'Height (px)', 'business-bloomer-post-embeds-for-linkedin' ),
+				help: __( 'LinkedIn does not report a height, so set one that fits the post.', 'business-bloomer-post-embeds-for-linkedin' ),
 				value: attributes.height,
 				onChange: ( height ) => setAttributes( { height } ),
 				min: 200,
@@ -102,7 +101,7 @@
 				( isSelected || attributes.caption ) && el( RichText, {
 					tagName: 'figcaption',
 					className: 'wp-element-caption',
-					placeholder: __( 'Add caption', TD ),
+					placeholder: __( 'Add caption', 'business-bloomer-post-embeds-for-linkedin' ),
 					value: attributes.caption,
 					onChange: ( caption ) => setAttributes( { caption } ),
 				} )
