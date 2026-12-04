@@ -67,6 +67,13 @@ The link isn't a public LinkedIn post: it may be private, deleted, or a profile,
 
 Yes. Put the LinkedIn post link on its own line, like a YouTube link.
 
+== Screenshots ==
+
+1. A LinkedIn post embedded in the block editor, with its settings in the sidebar.
+2. The LinkedIn block: paste a post URL or lnkd.in short link and click Embed.
+3. Compact post: the first lines with a "...more" link, and the height setting.
+4. The embedded post on the front end.
+
 == Changelog ==
 
 = 1.0.0 =

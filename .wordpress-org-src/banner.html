@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Banner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--brand:#0ea5e9;--soft:#bae6fd;--night:#0b1629;--display:"Hanken Grotesk",Arial,sans-serif;--mono:"IBM Plex Mono",monospace}
+html,body{margin:0;padding:0;background:var(--night)}
+.banner{container-type:inline-size;width:var(--w,772px);aspect-ratio:772/250;position:relative;overflow:hidden;background:var(--night);color:#fff;font-family:var(--display)}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(14,165,233,.45),rgba(14,165,233,0) 65%)}
+.in{position:absolute;inset:0;display:grid;grid-template-columns:1fr 46cqw;gap:3cqw;align-items:center;padding:0 4cqw 0 5.5cqw}
+.name{font-size:4.6cqw;line-height:1.04;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.name span{color:var(--soft)}
+.sub{font-size:1.85cqw;margin-top:2cqw;line-height:1.35;color:#c7d2e0}
+.sub .hl{color:#fff;font-weight:700}
+.stage{position:relative;height:30cqw}
+.paste{position:absolute;left:0;top:2.2cqw;width:40cqw;background:#13233d;border:.13cqw solid rgba(186,230,253,.25);border-radius:1cqw;padding:1.1cqw 1.4cqw;font-family:var(--mono);font-size:1.35cqw;color:#dbeafe;transform:rotate(-3deg);box-shadow:0 1.2cqw 2.8cqw rgba(0,0,0,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.paste b{color:var(--brand);font-weight:500}
+.card{position:absolute;right:0;top:7.2cqw;width:34cqw;background:#fff;color:#0f172a;border-radius:1.2cqw;padding:1.5cqw;box-shadow:0 1.6cqw 3.4cqw rgba(0,0,0,.55);transform:rotate(3deg);display:grid;gap:1cqw}
+.who{display:flex;gap:1cqw;align-items:center}
+.av{width:3.4cqw;height:3.4cqw;border-radius:50%;background:var(--brand);flex:none}
+.who div{display:grid;gap:.5cqw;flex:1}
+.who i{display:block;height:1cqw;border-radius:.5cqw;background:#cbd5e1;width:60%}
+.who i+i{width:40%;background:#e2e8f0}
+.t{height:1cqw;border-radius:.5cqw;background:#e2e8f0}
+.t.s{width:70%}
+.img{height:9cqw;border-radius:.8cqw;background:linear-gradient(135deg,#7dd3fc,#0ea5e9)}
+.arr{position:absolute;left:14cqw;top:6.4cqw;font-family:var(--mono);font-size:1.3cqw;color:var(--soft);transform:rotate(-3deg)}
+</style></head><body>
+<div class="banner">
+  <div class="glow" style="right:-6cqw;top:-24cqw;width:60cqw;height:60cqw"></div>
+  <div class="in">
+    <div>
+      <div class="name">Post Embeds<br><span>for LinkedIn</span></div>
+      <div class="sub">Paste a LinkedIn post link on its own line and <b class="hl">it turns into the post</b>. Short lnkd.in links too, or use the block.</div>
+    </div>
+    <div class="stage">
+      <div class="paste">linkedin.com/posts/<b>your-post</b>-share-7…</div>
+      <div class="card">
+        <div class="who"><span class="av"></span><div><i></i><i></i></div></div>
+        <div class="t"></div><div class="t s"></div>
+        <div class="img"></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

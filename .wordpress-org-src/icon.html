@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Icon</title>
+<style>
+:root{--brand:#0ea5e9;--soft:#bae6fd;--night:#0b1629}
+html,body{margin:0;padding:0;background:var(--night)}
+.icon{width:256px;height:256px;position:relative;overflow:hidden;background:var(--night)}
+.glow{position:absolute;left:-40px;top:-60px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(14,165,233,.55),rgba(14,165,233,0) 62%)}
+/* The embedded post: avatar, two text lines, an image. */
+.post{position:absolute;left:46px;top:40px;width:142px;height:164px;background:#fff;border-radius:14px;transform:rotate(-6deg);box-shadow:0 14px 30px rgba(0,0,0,.45);padding:16px;box-sizing:border-box;display:grid;align-content:start;gap:10px}
+.who{display:flex;gap:9px;align-items:center}
+.av{width:26px;height:26px;border-radius:50%;background:var(--brand);flex:none}
+.nm{height:10px;border-radius:5px;background:#cbd5e1;flex:1}
+.line{height:9px;border-radius:5px;background:#e2e8f0}
+.line.short{width:65%}
+.img{height:50px;border-radius:8px;background:linear-gradient(135deg,#7dd3fc,#0ea5e9)}
+/* The embed badge. */
+.emb{position:absolute;right:28px;bottom:28px;width:90px;height:90px;border-radius:50%;background:var(--brand);border:7px solid var(--night);box-sizing:border-box;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.emb svg{width:44px;height:44px}
+</style></head><body>
+<div class="icon">
+  <div class="glow"></div>
+  <div class="post">
+    <div class="who"><div class="av"></div><div class="nm"></div></div>
+    <div class="line"></div>
+    <div class="line short"></div>
+    <div class="img"></div>
+  </div>
+  <div class="emb"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+</div>
+</body></html>
