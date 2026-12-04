@@ -4,7 +4,7 @@ Tags: linkedin, embed, block, social, lnkd.in
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,9 @@ Yes. Put the LinkedIn post link on its own line, like a YouTube link.
 4. The embedded post on the front end.
 
 == Changelog ==
+
+= 1.0.1 =
+* Added the plugin homepage link.
 
 = 1.0.0 =
 * First release.

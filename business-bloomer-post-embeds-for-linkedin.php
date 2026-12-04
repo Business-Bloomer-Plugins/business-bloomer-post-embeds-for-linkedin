@@ -1,12 +1,13 @@
 <?php
 /**
  * Plugin Name:       Business Bloomer Post Embeds for LinkedIn
+ * Plugin URI:        https://www.businessbloomer.com/
  * Description:       Embed LinkedIn posts with a block, or paste a LinkedIn post URL or lnkd.in short link on its own line.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Business Bloomer
- * Author URI:        https://www.businessbloomer.com
+ * Author URI:        https://businessbloomer.com/
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       business-bloomer-post-embeds-for-linkedin
