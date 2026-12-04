@@ -14,6 +14,8 @@ Embed LinkedIn posts in the block editor. Paste a post URL or lnkd.in short link
 
 WordPress embeds YouTube videos, X posts and Spotify tracks when you paste their link, but not LinkedIn posts. LinkedIn has no oEmbed service, so the only option was copying the iframe code from "Embed this post" into a Custom HTML block. This plugin makes LinkedIn work like the others.
 
+https://youtu.be/fF6kHVpQQE8
+
 = What it adds =
 
 * **Paste to embed:** paste a LinkedIn post link on an empty line in the block editor and it becomes the embedded post, the same way YouTube links do.
